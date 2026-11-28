@@ -117,6 +117,9 @@ p + p { margin-top: 0.9rem; }
 .btn.ghost { background: transparent; color: var(--ink); border: 1px solid rgba(0,0,0,0.15); }
 .btn.ghost:hover { background: rgba(0,0,0,0.04); filter: none; }
 .btn-row { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem; margin-top: 1.75rem; }
+.store-badge { display: inline-flex; border-radius: 9px; transition: filter 0.15s; }
+.store-badge:hover { filter: brightness(1.25); }
+.store-badge img { display: block; height: 3rem; width: auto; }
 
 .tag {
   display: inline-block;
