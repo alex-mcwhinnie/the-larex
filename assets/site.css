@@ -175,10 +175,6 @@ p + p { margin-top: 0.9rem; }
 }
 .shots .phone img { border-radius: 13px; }
 
-.platforms { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1.25rem; }
-.platform { border: 1px solid var(--rule); background: var(--bg); border-radius: 6px; padding: 0.3rem 0.6rem; color: var(--body); }
-.platform em { font-style: normal; color: var(--muted); }
-
 .feature-list { list-style: none; display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem 2.5rem; }
 .feature-list li { padding-top: 1rem; border-top: 1px solid var(--rule); }
 .feature-list p { color: var(--body); font-size: 0.95rem; margin-top: 0.35rem; }
